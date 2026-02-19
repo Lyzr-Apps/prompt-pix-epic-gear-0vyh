@@ -1,0 +1,20 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "69974631953ca8351f0efedf",
+  "description": "Composes and sends an email with the generated image attached to the specified recipient via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "recipient_email": "string",
+    "subject": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "recipient_email": "sample string",
+    "subject": "sample string",
+    "message": "sample string"
+  }
+}

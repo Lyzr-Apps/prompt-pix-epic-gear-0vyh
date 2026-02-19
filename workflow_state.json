@@ -1,0 +1,28 @@
+{
+  "agents": [
+    {
+      "name": "Image Generator Agent",
+      "agent_id": "69974622da24aa5b2318049c",
+      "type": "image",
+      "has_image_output": true,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": false,
+      "tools": [],
+      "model": "gemini-2.5-flash",
+      "provider": "Google"
+    },
+    {
+      "name": "Email Sender Agent",
+      "agent_id": "69974631953ca8351f0efedf",
+      "type": "standard",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": false,
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "model": "gpt-4.1",
+      "provider": "OpenAI"
+    }
+  ]
+}

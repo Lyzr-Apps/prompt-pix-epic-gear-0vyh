@@ -1,0 +1,13 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "69974622da24aa5b2318049c",
+  "agent_type": "image",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "image_description": "string",
+    "style_applied": "string",
+    "prompt_interpreted": "string"
+  },
+  "notes": "Image is returned via module_outputs.artifact_files at top level of response. Access via result.module_outputs?.artifact_files"
+}

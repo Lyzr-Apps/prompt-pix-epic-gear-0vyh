@@ -1,0 +1,14 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "69974631953ca8351f0efedf",
+  "agent_type": "standard",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": "string",
+    "recipient_email": "string",
+    "subject": "string",
+    "message": "string"
+  },
+  "notes": "Standard JSON response agent. Access via result.response.result.{fields}"
+}

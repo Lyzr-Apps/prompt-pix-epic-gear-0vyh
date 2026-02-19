@@ -1,0 +1,26 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "69974622da24aa5b2318049c",
+  "description": "Generates images from user text prompts, interprets style/aesthetic preferences, and returns high-quality AI-generated images",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_description": "string",
+    "style_applied": "string",
+    "prompt_interpreted": "string"
+  },
+  "example_response": {
+    "image_description": "sample string",
+    "style_applied": "sample string",
+    "prompt_interpreted": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
